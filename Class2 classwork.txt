@@ -1,0 +1,67 @@
+#vowels panagram check
+#vowels panagram check
+inp = input("Enter a string:")
+vowels = {
+    "a":0,
+    "e":0,
+    "i":0,
+    "o":0,
+    "u":0,
+}
+
+for c in inp:
+    if c in vowels:
+        vowels[c]+=1
+
+print(vowels)
+
+inp2 = input("Enter a list of integers:")
+numbers = {
+    "1":0,
+    "2":0,
+    "3":0,
+    "4":0,
+    "5":0,
+    "6":0,
+    "7":0,
+    "8":0,
+    "9":0,
+    "0":0,
+}
+
+for i in inp2:
+    if i in numbers:
+        numbers[i]+=1
+
+print(numbers)
+
+panagram = True
+for count in inp2.values():
+    if count == "0":
+        panagram = False
+
+
+    if inp == panagram:
+        print("The entered string is an panagram.")
+    else:
+        print("The entered string is not a panagram.")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
